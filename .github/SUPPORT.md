@@ -4,8 +4,7 @@ KN990x projects are maintained by one person in their spare time. There is no pa
 support, but questions and reports are welcome.
 
 - **Read first:** the repository's README covers installation, configuration and the
-  common problems. The product sites (easypages.app, pullpilot.app, vuzon.cc) have the full
-  documentation.
+  common problems. The product site (vuzon.cc) has the full documentation.
 - **Found a bug?** Open an issue with the bug report template and include the version or
   image tag you run.
 - **Have an idea?** Open an issue with the feature request template. Explain the problem
