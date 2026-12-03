@@ -1,6 +1,6 @@
 # KN990x shared workflows and defaults
 
-The CI and release pieces that every public KN990x repository uses, kept in one
+The CI and release pieces that every maintained public KN990x repository uses, kept in one
 place so they cannot drift apart — and tested here, against fixtures, before any repository
 picks up a new version. It also holds the default community health files for every KN990x
 repository (see [Community defaults](#community-defaults)).
@@ -32,8 +32,8 @@ its own of the same kind — public or private. A repository's own file always w
 | File | Default for |
 | --- | --- |
 | [`FUNDING.yml`](.github/FUNDING.yml) | The Sponsor button (Ko-fi). |
-| [`SECURITY.md`](.github/SECURITY.md) | How to report a vulnerability privately. The products keep their own, with their threat model. |
-| [`CONTRIBUTING.md`](.github/CONTRIBUTING.md) | The common rules (pnpm only, `.nvmrc`, full local check, no secrets). The products keep their own, with their toolchain. |
+| [`SECURITY.md`](.github/SECURITY.md) | How to report a vulnerability privately. A product may keep its own, with its threat model (vuzon does). |
+| [`CONTRIBUTING.md`](.github/CONTRIBUTING.md) | The common rules (pnpm only, `.nvmrc`, full local check, no secrets). A product may keep its own, with its toolchain (vuzon does). |
 | [`SUPPORT.md`](.github/SUPPORT.md) | Where to get help. |
 | [`CODE_OF_CONDUCT.md`](.github/CODE_OF_CONDUCT.md) | Conduct in issues and pull requests. |
 | [`ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | Bug report and feature request forms; blank issues off. All or nothing: a repository with its own templates uses none of these. |

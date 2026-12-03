@@ -11,19 +11,19 @@ body:
     id: version
     attributes:
       label: Version
-      description: Release, image tag or commit you are running.
+      description: Release, image tag or commit you are running. Required for self-hosted; leave it empty for the hosted app.
       placeholder: v2.1.4, ghcr.io/kn990x/<name>:2.1, or a commit SHA
     validations:
-      required: true
+      required: false
   - type: dropdown
     id: install
     attributes:
       label: How it runs
       options:
+        - Hosted service (web app)
         - Docker Compose
         - Docker (other)
-        - Installed service (systemd / LaunchAgent)
-        - From a clone
+        - From source
         - Other
     validations:
       required: true
