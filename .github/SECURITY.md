@@ -1,8 +1,8 @@
 # Security policy
 
 This is the default policy for every KN990x repository that does not ship its own
-`SECURITY.md`. Repositories that do (EasyPages, PullPilot, vuzon, Glassys) describe their
-threat model and scope there, and that file takes precedence.
+`SECURITY.md`. Repositories that ship their own (vuzon does) describe their threat model and
+scope there, and that file takes precedence.
 
 ## Reporting a vulnerability
 
@@ -22,7 +22,7 @@ Helpful things to include:
 
 ## What to expect
 
-These are hobby projects maintained by one person. Expect a first reply within a few
+These projects are maintained by one person. Expect a first reply within a few
 days. Fixes ship in a new release (or on `main` where there are no releases yet), and the
 advisory is published once users have had a chance to upgrade, with credit unless you
 prefer to stay anonymous.

@@ -14,8 +14,10 @@ layout and checks.
 ## Making a change
 
 1. Fork the repository and work on a branch.
-2. Use the toolchain the repository pins: **pnpm only** (never npm or Yarn; `corepack
-   enable` picks up the version in `packageManager`) and the Node version in `.nvmrc`.
+2. Use the toolchain the repository pins: **pnpm only** (never npm or Yarn), in the version
+   `packageManager` names, and the Node version in `.nvmrc`. Node 25 and later no longer
+   ship corepack: install it once with `npm install -g corepack`, then `corepack enable`
+   picks up that pnpm version.
 3. Run the repository's full local check before opening the pull request (the README or
    the repository's own `CONTRIBUTING.md` names it; usually `pnpm run check`).
 4. Keep the pull request focused, and say **why** the change is needed, not only what it
