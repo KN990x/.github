@@ -1,2 +1,2 @@
 # Used by this repository's CI to check the composite actions against their schema.
-check-jsonschema==0.38.2
+check-jsonschema==0.40.0
